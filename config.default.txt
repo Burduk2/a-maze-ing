@@ -1,0 +1,11 @@
+# Maze dimensions are measured in walkable cells.
+WIDTH=15
+HEIGHT=12
+ENTRY=0,0
+EXIT=8,9
+OUTPUT_FILE=output.txt
+PERFECT=false
+
+# 42 by default
+# SEED=123
+
